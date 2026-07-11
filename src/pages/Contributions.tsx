@@ -26,6 +26,14 @@ export default function Contributions() {
   // The graph shows a rolling ~6-month window. `monthOffset` pages that
   // window back in time a month at a time; 0 always means "ending today".
   const [monthOffset, setMonthOffset] = React.useState(0);
+  const graphWeeks = React.useMemo(() => {
+    if (typeof window === "undefined") return 26;
+
+    if (window.innerWidth < 400) return 18; // Small phones
+    if (window.innerWidth < 640) return 22; // Normal phones
+
+    return 26; // Tablets/Desktop
+}, []);
   const endAnchor = React.useMemo(() => addMonths(new Date(), monthOffset), [monthOffset]);
   const isAtPresent = monthOffset === 0;
   const rangeLabel = React.useMemo(() => {
@@ -46,8 +54,8 @@ export default function Contributions() {
         </p>
       </div>
 
-      <div className="rounded-lg border border-base-border bg-base-surface p-3.5 sm:p-5">
-        <div className="mb-3.5 flex flex-col gap-2.5 sm:mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+      <div className="rounded-lg border border-base-border bg-base-surface p-3 sm:p-5">
+        <div className="mb-2.5 flex flex-col gap-2 sm:mb-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-x-6">
             <div>
               <p className="text-xs text-ink-muted">Current streak</p>
@@ -81,7 +89,7 @@ export default function Contributions() {
           </div>
         </div>
 
-        <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-0.5">
             <Button
               variant="ghost"
@@ -126,7 +134,7 @@ export default function Contributions() {
         ) : (
           <ContributionGraph
             contributions={contributions ?? []}
-            weeks={26}
+            weeks={graphWeeks}
             endAnchor={endAnchor}
             loading={isLoading}
             onSelectDay={setSelectedDay}

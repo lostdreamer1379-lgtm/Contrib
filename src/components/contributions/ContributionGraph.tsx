@@ -86,11 +86,11 @@ export const ContributionGraph = React.memo(function ContributionGraph({
 
   if (loading) {
     return (
-      <div className="flex gap-1 overflow-x-auto pb-2 sm:gap-[3px]" aria-hidden="true">
+      <div className="flex gap-0.5 overflow-x-auto pb-2 sm:gap-[3px]" aria-hidden="true">
         {Array.from({ length: weeks }).map((_, i) => (
-          <div key={i} className="flex flex-col gap-1 sm:gap-[3px]">
+          <div key={i} className="flex flex-col gap-0.5 sm:gap-[3px]">
             {Array.from({ length: 7 }).map((_, j) => (
-              <div key={j} className="h-3.5 w-3.5 animate-pulse rounded-[3px] bg-base-raised sm:h-3 sm:w-3" />
+              <div key={j} className="h-3 w-3 animate-pulse rounded-[3px] bg-base-raised sm:h-3 sm:w-3" />
             ))}
           </div>
         ))}
@@ -113,7 +113,7 @@ export const ContributionGraph = React.memo(function ContributionGraph({
         )}`}
       >
         <div className="inline-flex flex-col gap-1 pb-1">
-          <div className="flex gap-1 pl-2.5 text-[11px] text-ink-faint sm:gap-[3px] sm:pl-6 sm:text-[10px]" aria-hidden="true">
+          <div className="flex gap-1 pl-1 text-[11px] text-ink-faint sm:gap-[3px] sm:pl-6 sm:text-[10px]" aria-hidden="true">
             {monthLabels.map((label, i) => (
               <div key={i} className="w-3.5 shrink-0 sm:w-3">
                 {label}
