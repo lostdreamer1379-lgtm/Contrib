@@ -33,120 +33,74 @@ export const HABIT_COLOR_NAMES: Record<string, string> = {
 };
 
 export const HABIT_ICONS = [
+  // Fitness & Sports
   "Dumbbell",
-  "BookOpen",
-  "Droplet",
-  "Brain",
-  "Code2",
-  "Pencil",
-  "Moon",
-  "Sun",
-  "Music",
-  "Salad",
-  "Heart",
-  "Target",
-  // Fitness
   "Bike",
   "Footprints",
   "Activity",
-  "Medal",
   "Trophy",
 
-  // Health
+  // Health & Nutrition
+  "Heart",
+  "Droplet",
   "Apple",
   "Carrot",
   "Utensils",
-  "Soup",
-  "CupSoda",
   "Coffee",
-  "Milk",
   "Pill",
   "Stethoscope",
 
-  // Productivity
+  // Productivity & Work
   "Briefcase",
   "Laptop",
-  "Monitor",
   "ClipboardList",
   "Calendar",
   "Clock",
-  "AlarmClock",
   "CheckCircle2",
-  "ListTodo",
 
   // Learning
+  "BookOpen",
   "GraduationCap",
   "Library",
   "Languages",
   "NotebookPen",
-  "FileText",
 
-  // Coding
+  // Coding & Tech
+  "Code2",
   "Terminal",
   "Bug",
   "Database",
   "Server",
-  "Globe",
-  "Cpu",
 
-  // Mindfulness
+  // Mindfulness & Wellness
+  "Brain",
+  "Moon",
+  "Sun",
   "Sparkles",
-  "Smile",
   "Leaf",
-  "Flower2",
-  "Wind",
 
-  // Finance
-  "Wallet",
-  "Coins",
-  "PiggyBank",
-  "BadgeDollarSign",
-
-  // Hobbies
-  "Camera",
-  "Gamepad2",
+  // Creative
+  "Pencil",
   "Palette",
+  "Camera",
+  "Music",
   "Mic2",
-  "Film",
-  "Headphones",
 
-  // Home
+  // Home & Lifestyle
   "Home",
   "CookingPot",
   "Bed",
   "ShowerHead",
-  "WashingMachine",
 
   // Travel
   "Plane",
-  "Train",
   "Car",
-  "MapPinned",
   "Compass",
 
-  // Pets & Nature
-  "Dog",
-  "Cat",
-  "Trees",
-  "Flower",
-  "Sprout",
-
-  // Misc
-  "Gift",
-  "Bell",
-  "Shield",
-  "Lock",
-  "Rocket",
-  "Flag",
+  // General
+  "Target",
   "Star",
   "Flame",
-  "Infinity",
   "Zap",
-  "Lightbulb",
-  "Gem",
-  "Crown",
-  "Timer",
-  "Check",
-  "Circle",
-  "Hexagon",
+  "Rocket",
 ] as const;
